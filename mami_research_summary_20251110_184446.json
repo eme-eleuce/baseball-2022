@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "date": "2025-11-10 18:44:46",
+    "total_songs": 51,
+    "unique_artists": 47,
+    "total_mentions": 457,
+    "year_range": "2002-2024"
+  },
+  "terms_analyzed": [
+    "mami",
+    "mamacita",
+    "gata",
+    "chula",
+    "tiguera",
+    "baddie",
+    "bellaquita",
+    "nena",
+    "linda",
+    "bella",
+    "hermosa",
+    "rica"
+  ],
+  "summary_by_term": {
+    "mami": {
+      "num_songs": 7,
+      "total_mentions": 55,
+      "avg_mentions": 7.857142857142857,
+      "top_song": "Hey Mami"
+    },
+    "mamacita": {
+      "num_songs": 7,
+      "total_mentions": 128,
+      "avg_mentions": 18.285714285714285,
+      "top_song": "Mamacita"
+    },
+    "gata": {
+      "num_songs": 1,
+      "total_mentions": 7,
+      "avg_mentions": 7.0,
+      "top_song": "Gata Only"
+    },
+    "chula": {
+      "num_songs": 9,
+      "total_mentions": 39,
+      "avg_mentions": 4.333333333333333,
+      "top_song": "Chula"
+    },
+    "tiguera": {
+      "num_songs": 6,
+      "total_mentions": 25,
+      "avg_mentions": 4.166666666666667,
+      "top_song": "Tiguerazo"
+    },
+    "baddie": {
+      "num_songs": 3,
+      "total_mentions": 74,
+      "avg_mentions": 24.666666666666668,
+      "top_song": "질주 (2 Baddies)"
+    },
+    "bellaquita": {
+      "num_songs": 5,
+      "total_mentions": 37,
+      "avg_mentions": 7.4,
+      "top_song": "Wao Bellaquita"
+    },
+    "nena": {
+      "num_songs": 2,
+      "total_mentions": 11,
+      "avg_mentions": 5.5,
+      "top_song": "Nena Maldición"
+    },
+    "linda": {
+      "num_songs": 3,
+      "total_mentions": 19,
+      "avg_mentions": 6.333333333333333,
+      "top_song": "Linda"
+    },
+    "bella": {
+      "num_songs": 3,
+      "total_mentions": 40,
+      "avg_mentions": 13.333333333333334,
+      "top_song": "Bella"
+    },
+    "hermosa": {
+      "num_songs": 5,
+      "total_mentions": 22,
+      "avg_mentions": 4.4,
+      "top_song": "Hermosa"
+    }
+  }
+}
